@@ -1,0 +1,3 @@
+month,total_requests,avg_processing_time,avg_waiting_time,delay_rate,repeat_review_rate
+January,600,25.778333333333332,9.67,20.666666666666668,15.666666666666668
+February,600,31.501666666666665,9.53,39.0,34.166666666666664

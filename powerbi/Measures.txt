@@ -1,0 +1,13 @@
+Requests Count = COUNTROWS('Requests')
+
+Mean Minutes = AVERAGE('Requests'[processing_time])
+
+Late Requests = SUM('Requests'[delayed])
+
+Late Rate = DIVIDE([Late Requests], [Requests Count])
+
+Repeat Rate = DIVIDE(SUM('Requests'[repeat_review]), [Requests Count])
+
+Mean First Wait = AVERAGE('Requests'[waiting_time])
+
+Mean Gap = AVERAGE('Requests'[Between reviews])
